@@ -7,6 +7,8 @@ A Resource Group can be used to group a number of different resources for a sing
 ## Azure Function App
 Can have several deployment slots, enabling testing and maintainance without service interruption.
 
+[[Azure Function App]]
+
 ## Azure Logic App
 A low-code solution for basic data transfer and processing.
 
