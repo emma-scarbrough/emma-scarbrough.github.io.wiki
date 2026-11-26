@@ -1,1 +1,10 @@
-Welcome to the emma-scarbrough.github.io wiki!
+## Page Listing:
+- [[Software Engineering]]
+- [[Microsoft Azure]]
+- [[Systems Integration]]
+- [[Identity Governance]]
+- [[Application Security]]
+- [[Technical Documentation]]
+- [[Web Development]]
+- [[SQL and Databases]]
+- [[Linux OS]]
