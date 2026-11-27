@@ -11,7 +11,7 @@ A solution within an environment should contain:
 - Power Apps Canvas app
 
 ### Canvas Apps
-Created in Power Apps.
+Created in Power Apps Maker portal.
 
 Applications can be created in SharePoint Lists. These can be integrated into Power Apps.
 
@@ -23,6 +23,12 @@ A process diagram and a data model can be viewed in the Power Apps designer.
 
 Can also use DataVerse as a data source. DataVerse requires a premium licence.
 
+For an interactive element, such as a button, in the Canvas App, we can use a formula for presenting data. e.g.
+```
+Patch(Inspections, 'Inspection List'.Selected, {'Status Reason':'Status Reason (Inspections)'.Failed});Back(ScreenTransition.UnCoverRight);
+```
+
+----
 ### Model Apps
 Select model-driven option. The data model is displayed first. This is for navigating data and data models.
 
@@ -71,3 +77,49 @@ In PowerShell, run:
 ```PowerShell
 pac tool cmt
 ```
+
+If that doesn't work, try the following:
+Getting the data imported, as the pac tool cmt doesn't work.
+
+- Get the Nupkg for the [[Microsoft.PowerApps.CLI](https://www.nuget.org/packages/Microsoft.PowerApps.CLI)](https://www.nuget.org/packages/Microsoft.PowerApps.CLI)
+- Rename the package file extension to .zip and extract.
+- Navigate to the /tools subdirectory.
+- Run the DataMigrationUtility.exe program.
+- The data import option is the third one in the menu.
+
+----
+## Using Power Automate
+Looking at 'Cloud Flows', mainly.
+
+Can use this with Logic Apps.
+
+Will be found inside the Azure Portal.
+
+A full workflow system can be created to use this.
+
+Runs under the 'consumption' plan/model.
+
+Triggers and actions used in Power Automate. Primary format is JSON.
+
+Power Automate design view is very similar to the design view for a Logic App.
+
+There are several types of Power Automate flow.
+
+The 'Cloud flow activity' to see the status of the Power Automate platform.
+
+Error handling is important. Can use the Try-Catch pattern for this, in addition to the standard fail conditions.
+
+Anything using the DataVerse will requireme a premium licence.
+
+Business Units are related to security. Found under environment settings. Permissions are inherited from the scope. Can be applied to Power Automate triggers.
+
+Filtering update triggers.
+
+Query types:
+- OData
+- FetchXML query
+
+Advanced features
+- Handle sensitive data. Secure inputs and outputs in the settings for the environment. Gives access to Key Vaults. Security roles can be configured by running the Power Automate under an Azure Active Directory Security Principal.
+- Child flows can be triggered by a parent flow. Might be better off creating as a Logic App in that case.
+- A Power Automate flow could be called from a Canvas app.
