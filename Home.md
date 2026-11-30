@@ -8,3 +8,4 @@
 - [[Web Development]]
 - [[SQL and Databases]]
 - [[Linux OS]]
+- [[Resources]]
