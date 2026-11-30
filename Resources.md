@@ -2,3 +2,4 @@
 - [Bruno API Client](https://www.usebruno.com/)
 - [Data Structures & Algorithms Visualization Tool](https://csvistool.com/)
 - [Sanzo Wada's Colour Combinations](https://colorcombinations.org/)
+- [Windows Terminal](https://github.com/microsoft/terminal)
