@@ -1,7 +1,7 @@
 ## Setting Up a Unit Test Project
 Add a xUnit project to the solution, then add an assembly reference in that to the project being tested. Just to check the test method executes and to show the format of a basic class:
 
-```
+```cs
 using Xunit;
 
 public class UnitTest1
@@ -28,7 +28,7 @@ And, if your code is anything like mine (which deviated somewhat from the prescr
 ## Testing a Home Controller Method
 Unit testing a *HomeController* in a .NET Core application that's using the repository pattern is less straightforward. I'm not using DbContext or the Entity Framework model directly. The good news is it's not necessary to duplicate the Repository Pattern or the Unit of Work, as they can be imported from the application project:
 
-```
+```cs
 using DotNetCore6.Controllers;
 using DotNetCore6.Data;
 using DotNetCore6.Models;
@@ -38,7 +38,7 @@ using System.Collections.Generic;
 
 The unit test must create an instance of *HomeController*, which requires *something* like *IUnitOfWork* to be passed to it. This takes the place of DbContext.
 
-```
+```cs
 public HomeController(IUnitOfWork unitOfWork)
 {
   _unitOfWork = unitOfWork;
@@ -47,7 +47,7 @@ public HomeController(IUnitOfWork unitOfWork)
 
 [Moq](https://github.com/Moq/moq4/wiki/Quickstart) can be used for creating a test instance of *IUnitOfWork* and the repositories, and for passing them to *HomeController*. The method under test, *PowerOn()*, simply fetches a list of computers from the *Computers* model and returns that in a view.
 
-```
+```cs
 [Fact]
 public void TestPowerOnView()
 {
@@ -66,7 +66,7 @@ The next step is to attach the repositories to the Unit of Work being passed to 
 
 If we use something like the following code (the *GetAll()* method is defined in *my* implementation of Unit of Work) and set a breakpoint on the *HomeController* again, we find that it's discovered *IComputersRepository*, *ILabsRepository* and *IUsersRepository*. The interfaces don't refer to actual repositories or entities yet.
 
-```
+```cs
 [Fact]
 public void TestPowerOnView()
 {
@@ -86,7 +86,7 @@ public void TestPowerOnView()
 ## Adding Mock Entities
 The next problem is that of getting the entities passed to the controller. Normally a repository will refer to an IEnumerable/List<Entities>. For the sake of making things easier to follow, I've created a mock repository within the test method.
 
-```
+```cs
 [Fact]
 public void TestPowerOnView()
 {
@@ -123,7 +123,7 @@ This test will pass, but it only verifies that a view was returned by PowerOn().
 ## Testing the Return Data
 In this case, getting the model returned also wasn't straightforward, as I couldn't access the model directly. I needed to add some extra code to extract that.
 
-```
+```cs
 var viewResult = Assert.IsType<ViewResult>(result);
 var model = Assert.IsAssignableFrom<IEnumerable<Computers>>(viewResult.ViewData.Model);
 
