@@ -2,5 +2,6 @@
 - [Bruno API Client](https://www.usebruno.com/)
 - [Data Structures & Algorithms Visualization Tool](https://csvistool.com/)
 - [DataWeave Online Editor](https://dataweave.mulesoft.com/learn/playground)
+- [Notepad++](https://notepad-plus-plus.org/)
 - [Sanzo Wada's Colour Combinations](https://colorcombinations.org/)
 - [Windows Terminal](https://github.com/microsoft/terminal)
