@@ -15,6 +15,8 @@ A low-code solution for basic data transfer and processing.
 ## Azure App Registration
 Enables external applications and services to use Azure Active Directory as an authentication method.
 
+See the [Azure App Registration page...](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/Azure-App-Registration)
+
 ## Azure Storage Accounts
 Data storage. Can potentially be used to host a Web site.
 
