@@ -4,6 +4,7 @@
 - [DataWeave Online Editor](https://dataweave.mulesoft.com/learn/playground)
 - [Microsoft Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer)
 - [Notepad++](https://notepad-plus-plus.org/)
+- [OWASP Top 10](https://owasp.org/projects/top-ten)
 - [Sanzo Wada's Colour Combinations](https://colorcombinations.org/)
 - [Windows Terminal](https://github.com/microsoft/terminal)
 - [W3Schools](https://www.w3schools.com/)
