@@ -6,3 +6,4 @@
 - [Notepad++](https://notepad-plus-plus.org/)
 - [Sanzo Wada's Colour Combinations](https://colorcombinations.org/)
 - [Windows Terminal](https://github.com/microsoft/terminal)
+- [W3Schools](https://www.w3schools.com/)
