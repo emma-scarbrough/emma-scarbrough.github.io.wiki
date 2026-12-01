@@ -13,7 +13,7 @@ Additionally, there are two methods that aren't used so frequently:
 ----
 
 ## Authentication Methods
-- OAUTH2
+- [[OAuth2]]
 - Basic
 - App Registration
 ----
