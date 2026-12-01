@@ -114,5 +114,3 @@ To redeploy the SSIS package, right-click on the solution, or a *.dtsx* file, an
 ### Sources
 
 https://docs.microsoft.com/en-us/sql/integration-services/sql-server-integration-services
-
-[#SQL](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#SQL) [#MS-SQL](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#MS-SQL) [#Database](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#Database) [#bbjobs](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#bbjobs) [#SSIS](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#SSIS) [#SSMS](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/SQL-and-Databases/_edit#SSMS)
