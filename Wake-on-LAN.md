@@ -27,5 +27,3 @@ Password: 0, 4 or 6
 
 ## Sources
 [[WireShark Documentation: WakeOnLAN](https://wiki.wireshark.org/WakeOnLAN)](https://wiki.wireshark.org/WakeOnLAN)
-
-[#WOL](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/_new#WOL) [#WakeOnLAN](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/_new#WakeOnLAN) [#Ethernet](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/_new#Ethernet)
