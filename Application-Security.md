@@ -7,5 +7,8 @@
 [[Software Vulnerability Scanning]]
 
 ## Security testing
+
 ## OAuth
+See [[OAuth2]]
+
 ## Secure configurations and secrets
