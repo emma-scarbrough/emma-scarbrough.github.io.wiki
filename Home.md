@@ -7,5 +7,6 @@
 - [[Technical Documentation]]
 - [[Web Development]]
 - [[SQL and Databases]]
+- [[LLMs]]
 - [[Linux OS]]
 - [[Resources]]
