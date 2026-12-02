@@ -18,12 +18,21 @@ Additionally, there are two methods that aren't used so frequently:
 - App Registration
 ----
 
-## .NET APIs
+## Types of Systems Integration
+### .NET APIs
+Basically a .NET API can be considered an MVC Web application without the view layer. It will listen for HTTP requests, route the requests to whichever controller method and return the response over HTTP. Instead of returning the HTML for a Web page, a .NET API will typically return data as a JSON payload.
 
-## Mulesoft
+A .NET API canm be deployed as a stand-alone application or as an Azure Function App.
 
-## SQL Server SSIS
+### Mulesoft
+While Mulesoft applications are cumbersome and inefficient, this method is worth considering for organisations wanting to move a large number of integrations to a centralised platform.
 
+### SQL Server SSIS
+This could require SQL Server administration expertise. The official Microsoft SSIS package editor has been deprecated.
+
+Typically these are automated SQL Server jobs that can read data from a source and sent the transformed output to a destination. Typically used as a systems integration between separate databases with different schema, where one database is being updated with records from another database.
+
+----
 ## Testing APIs
 The best tools I've come across for this are:
 - Bruno
