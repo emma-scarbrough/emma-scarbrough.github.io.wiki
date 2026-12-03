@@ -6,7 +6,7 @@
 - [[Application Security]]
 - [[Technical Documentation]]
 - [[Web Development]]
-- [[SQL and Databases]]
+- [[Database Services]]
 - [[LLMs]]
 - [[Linux OS]]
 - [[Resources]]
