@@ -28,3 +28,5 @@ Access is restricted by Azure identity and network addresses.
 ## Azure Service Bus
 Helps make Logic App services scalable.
 
+## Azure Data Factory
+Database alternative.
