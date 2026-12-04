@@ -27,6 +27,8 @@ A .NET API canm be deployed as a stand-alone application or as an Azure Function
 ### Mulesoft
 While Mulesoft applications are cumbersome and inefficient, this method is worth considering for organisations wanting to move a large number of integrations to a centralised platform.
 
+See the [[Mulesoft]] page.
+
 ### SQL Server Integration Services
 This could require SQL Server administration expertise. The official Microsoft SSIS package editor has been deprecated.
 
