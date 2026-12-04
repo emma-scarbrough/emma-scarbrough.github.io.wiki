@@ -8,7 +8,19 @@ For data integration and data transformation.
 See Data Transformation Services (DTS).
 
 ----
+## Tracing SQL Server Integration or Job Failure
 
+### Job Activity Monitor
+In SQL Server Management Studio’s Object Explorer window, select *SQL Server Agent* -> *Job Activity Monitor*.
+ 
+In the Job Activity Monitor window, check the Enabled and Status columns for the service(s) of interest. To view the details of a log entry, right-click on that entry and select ‘*View History*’.
+This will open the Log File Viewer for the service. Further information about a failed execution can be viewed by expanding the entry or by expanding the details pane below the log entries.
+
+### SSISDB Reports
+More detailed information about the cause of a service failure might be available in the SSISDB reporting.
+Under *Integration Services Catalogs* -> *SSISDB*, right-click on the service of interest, and select *Reports* -> *Standard Reports* -> *All Executions*. 
+
+----
 ### Fixing a Deployed SSIS Package
 Pretty good if you can't get files onto a server, and the server happens to have Visual Studio installed with Microsoft Data Tools installed.
 
