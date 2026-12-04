@@ -33,10 +33,10 @@ Hard-coding the user groups isn't a good idea, so I added them in a dedicated se
 
 ```JSON
 "ApplicationGroups": { 
-    "READ_ONLY_USERS_GROUP_ID": "924fca66-379c-4717-a558-af2e7ebc03fd",
-    "COURSE_AND_MODULE_ADMIN_GROUP_ID": "ff3c1afe-ec52-4937-8908-52286b91c9b9",
-    "STATIC_DATA_ADMIN_GROUP_ID": "c038b691-c965-46ac-a6bb-00937de091d0",
-    "SUPER_ADMIN_GROUP_ID": "854c0e07-c4a3-4193-aafa-58a434833bb3"
+    "READ_ONLY_USERS_GROUP_ID": "",
+    "COURSE_AND_MODULE_ADMIN_GROUP_ID": "",
+    "STATIC_DATA_ADMIN_GROUP_ID": "",
+    "SUPER_ADMIN_GROUP_ID": ""
 }
 ```
 
