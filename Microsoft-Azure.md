@@ -1,6 +1,8 @@
 ## Azure Active Directory
 Active Directory hosted on Azure.
 
+If there are issues with accounts for services using SSO for authentication, it's worth checking whether the users are members of the relevant Azure Active Directory groups.
+
 ## Resource Groups
 A Resource Group can be used to group a number of different resources for a single service. It can be a security group, separating access.
 

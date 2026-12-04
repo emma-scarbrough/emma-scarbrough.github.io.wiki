@@ -1,4 +1,8 @@
-Tips for producing and maintaining good technical documentation.
+There are at least three categories of documentation we might want to maintain:
+- Software design and architecture
+- Documentation for developers and others involved in the testing and deployment of the service(s)
+- High-level documentation for users and technical support teams
+
 
 ## Wiki
 A wiki, typically hosted on GitHub, would be the documentation used by developers and engineers. At the minimum, it should provide the information needed to set up a development environment, get the service running locally, testing and deployment.
