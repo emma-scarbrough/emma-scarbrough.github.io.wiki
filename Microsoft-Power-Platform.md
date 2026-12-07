@@ -123,3 +123,32 @@ Advanced features
 - Handle sensitive data. Secure inputs and outputs in the settings for the environment. Gives access to Key Vaults. Security roles can be configured by running the Power Automate under an Azure Active Directory Security Principal.
 - Child flows can be triggered by a parent flow. Might be better off creating as a Logic App in that case.
 - A Power Automate flow could be called from a Canvas app.
+
+----
+## Technical Design for Power Apps
+Power Apps don't need tp be complex, and the design can follow a few basic principles.
+
+Things to consider:
+- The entry page or entry view
+- What the user sees when a view or page is displayed
+- Does the Power App need a welcome screen
+
+The Power Platform has a 'Plan' section, which we might want to use during the design stage.
+
+With the basic design decided on, the next step is to determine whether some of the requirements can be met with existing components and services. Are there developers available to maintain the components?
+
+For the automation and data transforms, decide whether Logic Apps or Power Automate would be more appropriate.
+
+Determine when to use serverless computing, plug-ins or Power Automate
+
+Design an authentication and authorisation strategy.
+
+Design Azure integrations
+
+Design accessible code components
+
+If Co-Pilot is being used, look at Co-Pilot Studio.
+
+Evaluate configure vs. code options
+
+Get UI design ideas from Vercel.

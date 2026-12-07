@@ -110,3 +110,16 @@ The data objects returned by a command can be queried:
 - Group-Object
 - Measure-Object
 - Compare-Object
+
+----
+
+**Opening a file:**
+```powershell
+([System.Net.WebClient]::new()).DownloadFile('https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer/archive/master.zip', 'C:\LabFiles\master.zip')
+```
+
+**Decompress a file:**
+```powershell
+Expand-Archive -Path 'C:\LabFiles\master.zip' -DestinationPath 'C:\LabFiles'
+Move files to C:\Labfiles
+```
