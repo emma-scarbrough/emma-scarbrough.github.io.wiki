@@ -23,7 +23,9 @@ See the [Azure App Registration page...](https://github.com/emma-scarbrough/emma
 Data storage. Can potentially be used to host a Web site.
 
 ## Azure Key Vault
-Access is restricted by Azure identity and network addresses.
+This service can be used as relatively secure storage for keys, certificates and secrets. Though the data isn't encrypted, access can be restricted to specific Azure identities and network addresses. Azure Key Vault also provides an API, which can be used for automated read and write operations.
+
+See the [[Azure Key Vault]] page.
 
 ## Azure Service Bus
 Helps make Logic App services scalable.
