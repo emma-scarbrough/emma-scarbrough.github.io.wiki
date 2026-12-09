@@ -24,6 +24,9 @@ Basically a .NET API can be considered an MVC Web application without the view l
 
 A .NET API canm be deployed as a stand-alone application or as an Azure Function App.
 
+### Azure Integration Services
+See the [Azure Integration Services] page.
+
 ### Mulesoft
 While Mulesoft applications are cumbersome and inefficient, this method is worth considering for organisations wanting to move a large number of integrations to a centralised platform.
 
