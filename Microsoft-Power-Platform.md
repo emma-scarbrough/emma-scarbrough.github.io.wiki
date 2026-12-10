@@ -1,15 +1,22 @@
 ## Power Apps for Developer
 https://powerapps.microsoft.com/
 
-To create an environment, we should select 'Default', and select 'Developer' in the Type drop-down. There will be one or more environments for the development of Power Apps.
+## Creating an Environment
+It is a good idea to have both a developer environment and a production environment.
 
-To this, we might want to add a Dataverse.
+Access the Power Platform admin centre (https://admin.powerplatform.microsoft.com) and sign in. Select '*Get Started*', if a Welcome to the Power Platform modal is displayed.
+
+Select '*Manage*' -> '*Environments*', in the left-hand menu. There might be a default environment listed, and any others that were created previously for the organisation.
+In this menu, we also have the option of creating a new environment. The Type option for this can be 'Developer' or 'Production.
+
+On the '*Add Dataverse*' tab, select '*Save*'.
 
 A solution within an environment should contain:
 - Microsoft Dataverse data model
 - Power Apps Model-driven app
 - Power Apps Canvas app
 
+----
 ### Canvas Apps
 Created in Power Apps Maker portal.
 
@@ -35,6 +42,56 @@ Select model-driven option. The data model is displayed first. This is for navig
 The better option to use for applications centred around writing and modifying data, whereas Canvas Apps are more about the presentation of data.
 
 ----
+## Power Apps Component Framework (PCF)
+Custom Power App components can be developed using the Power Apps Component Framework (PCF). These can be developed using ready-made libraries, such as React and Vue.
+
+The rough process for PCF development is:
+- Use the Power Apps command line utility to initialise a new component.
+- Develop the component's logic using TypeScript.
+- Publish the component.
+- Configure a form to use the component.
+
+### Initialising a PCF Project
+Install Node.js, ideally the LTS version.
+Start the developer command line, and create the PCF component project directory.
+
+```powershell
+cd C:\LabFiles\L07
+mkdir pcfTimelineControl
+cd pcfTimelineControl
+mkdir src
+cd src
+```
+
+Initialise the component in the command line:
+
+```powershell
+pac pcf init --name [component name] --namespace [namespace] --template [template name]
+npm install  
+```
+
+After building and testing the code locally, using 'npm build' and 'npm start', we want to build the project as a PCF solution, using pac.
+
+```powershell
+pac solution init --publisher-name [your name] --publisher-prefix [your name]
+pac solution add-reference --path ..\src
+msbuild /t:build /restore
+```
+
+### Publish to Microsoft Dataverse
+
+Exercise 2: Publish to Microsoft Dataverse
+Objective: In this exercise, you will publish the timeline control to your Microsoft Dataverse and add it to the Permit main form.
+
+- Get the environment URL from https://admin.powerplatform.microsoft.com.
+
+- In the project's source directory, in Visual Studio Code, run the following command:
+```pac auth create --environment <Environment URL>```
+
+- After authenticating with the Power Apps platform, run the following command to build the project:
+```msbuild /t:build /restore```
+
+----
 ## Development Hints
 There are three types of variables:
 - Global - Generally application scope.
@@ -48,6 +105,8 @@ There are three types of variables:
 >- Collect() : Update all rows in a collection.
 >- ClearCollect() : Handle data caching.
 >- Concurrent() : Load data from multiple sources.
+>- OnStart()
+>- OnVisible()
 
 A variable can store a single row of data.
 
@@ -88,41 +147,8 @@ Getting the data imported, as the pac tool cmt doesn't work.
 - The data import option is the third one in the menu.
 
 ----
-## Using Power Automate
-Looking at 'Cloud Flows', mainly.
-
-Can use this with Logic Apps.
-
-Will be found inside the Azure Portal.
-
-A full workflow system can be created to use this.
-
-Runs under the 'consumption' plan/model.
-
-Triggers and actions used in Power Automate. Primary format is JSON.
-
-Power Automate design view is very similar to the design view for a Logic App.
-
-There are several types of Power Automate flow.
-
-The 'Cloud flow activity' to see the status of the Power Automate platform.
-
-Error handling is important. Can use the Try-Catch pattern for this, in addition to the standard fail conditions.
-
-Anything using the DataVerse will requireme a premium licence.
-
-Business Units are related to security. Found under environment settings. Permissions are inherited from the scope. Can be applied to Power Automate triggers.
-
-Filtering update triggers.
-
-Query types:
-- OData
-- FetchXML query
-
-Advanced features
-- Handle sensitive data. Secure inputs and outputs in the settings for the environment. Gives access to Key Vaults. Security roles can be configured by running the Power Automate under an Azure Active Directory Security Principal.
-- Child flows can be triggered by a parent flow. Might be better off creating as a Logic App in that case.
-- A Power Automate flow could be called from a Canvas app.
+## Power Automate
+See the [Power Automate] page.
 
 ----
 ## Technical Design for Power Apps
@@ -152,3 +178,55 @@ If Co-Pilot is being used, look at Co-Pilot Studio.
 Evaluate configure vs. code options
 
 Get UI design ideas from Vercel.
+
+----
+## Dataverse
+We can use REST or the Dataverse SDKs.
+
+There is an entire architecture for Dataverse.
+- Persistent Dataverse
+- Rules and Logic
+- Security
+- Schema
+- APIs
+
+A Plug-in is a managed class that is registered and run when an event occurs. It will use the Dataverse SDK and/or Web API. It can run in synchronous or asynchronous mode.
+
+### Event Pipeline
+- Pre-validation
+- Pre-operation
+- Main operation
+- Post-operation
+
+Development should only be started when there are no native features to provide the same thing in Power Automate or a Power App.
+
+- A plug-in will perform better.
+- A well-developed plug-in would always be the most efficient way to apply business logic.
+- A plug-in can be more versatile than native features.
+- A plug-in could perform more data operations than a client script.
+
+Not sure if the IPlugin interface has been moved into .NET Core yet.
+
+Tracing service for logging messages coming back from the Dataverse.
+
+Cancel on pre-validation state instead of pre-operation state.
+
+Input parameters are typically entity collections.
+Output parameters are tables.
+
+### Troubleshooting
+- ITracing service
+- Plug-in trace logs
+
+- Filter columns to trigger a plug-in on, so it runs only when required.
+- Don't register a plug-in on any table.
+- Minimise operations as 2 minute limit.
+- Check the depth of a transaction.
+- Handle all errors.
+- Use pre and post image to remove the need to retrieve data as a first step.
+- Configure a Custom API message.
+
+When deploying, we'll use pac tool prt. This enables us to register an endpoint or Custom API. Create a connection. Register an assembly.
+
+
+

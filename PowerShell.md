@@ -118,6 +118,16 @@ The data objects returned by a command can be queried:
 ([System.Net.WebClient]::new()).DownloadFile('https://github.com/MicrosoftLearning/PL-400_Microsoft-Power-Platform-Developer/archive/master.zip', 'C:\LabFiles\master.zip')
 ```
 
+**Remove a file:**
+```powershell
+Remove-item 'C:\LabFiles\master.zip'
+```
+
+**Remove a directory:**
+```powershell
+Remove-item 'C:\LabFiles\' -recurse -force
+```
+
 **Decompress a file:**
 ```powershell
 Expand-Archive -Path 'C:\LabFiles\master.zip' -DestinationPath 'C:\LabFiles'
