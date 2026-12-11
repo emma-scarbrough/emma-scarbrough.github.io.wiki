@@ -1,8 +1,4 @@
-## Page Listing:
-
->[!Software Engineering]
->Section here
-
+## Section Listing:
 - [[Software Engineering]]
 - [[Microsoft Azure]]
 - [[Systems Integration]]
