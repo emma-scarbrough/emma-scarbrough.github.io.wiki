@@ -1,4 +1,3 @@
-## Section Listing:
 - [[Software Engineering]]
 - [[Microsoft Azure]]
 - [[Systems Integration]]
