@@ -3,7 +3,7 @@
 
 ## Authorization (custom code and MS Graph)
 This deals with authorization - ensuring a given user has permissions to perform whichever actions through the application. This can be applied with Role-Based Access Control (RBAC) at the controller method level.
-[See page on adding RBAC to .NET APIs...](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/Adding-RBAC-to-APIs)
+[See page on adding RBAC to .NET APIs...](https://github.com/emma-scarbrough/emma-scarbrough.github.io/wiki/RBAC)
 
 ## Vulnerability scanning
 Though there are a number of tools available for scanning applications, vulnerability scanning is more commonly performed against dependencies.
