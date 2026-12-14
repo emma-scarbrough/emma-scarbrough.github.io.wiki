@@ -2,9 +2,12 @@
 - [[Microsoft Azure]]
 - [[Systems Integration]]
 - [[Identity Governance]]
+
 ----
-|- [[Application Security]]
-|  |- [[RBAC
+
+- [[Application Security]]
+- - [[RBAC]]
+
 ----
 
 - [[Technical Documentation]]
