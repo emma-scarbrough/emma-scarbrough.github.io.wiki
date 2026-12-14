@@ -12,12 +12,22 @@
 - [[Microsoft Azure]]
     - [[Azure App Registration]]
     - [[Azure Function App]]
+    - [[Azure Integration Services]]
     - [[Low Code Software]]
     - [[Infrastructure as Code]]
     - [[Azure Key Vault]]
 ----
 
 - [[Systems Integration]]
+    - [[TLS and SSL Certificates]]
+    - [[OAuth2]]
+    - [[Microsoft Graph]]#
+    - [[Azure Integration Services]]
+    - [[Mulesoft]]
+    - [[DataWeave]]
+
+----
+
 - [[Identity Governance]]
 
 ----
@@ -33,8 +43,17 @@
 ----
 
 - [[Technical Documentation]]
+
 - [[Web Development]]
+
+----
+
 - [[Database Services]]
+    - [[SQL Reference]]
+----
+
 - [[LLMs]]
+
 - [[Linux OS]]
+
 - [[Resources]]
