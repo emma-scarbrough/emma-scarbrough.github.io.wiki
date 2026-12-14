@@ -1,4 +1,14 @@
 - [[Software Engineering]]
+    - [[AJAX MVC]]
+    - [[Dependency Injection and Repository Pattern]]
+    - [[Repository Patterns]]
+    - [[Low Code Software]]
+    - [[Generative Technical Debt]]
+    - [[XUnit]]
+    - [[Redis]]
+
+----
+
 - [[Microsoft Azure]]
 - [[Systems Integration]]
 - [[Identity Governance]]
