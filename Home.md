@@ -14,6 +14,7 @@
     - [[Azure Function App]]
     - [[Azure Integration Services]]
     - [[Low Code Software]]
+    - [[Azure Storage Accounts]]
     - [[Infrastructure as Code]]
     - [[Azure Key Vault]]
 ----
