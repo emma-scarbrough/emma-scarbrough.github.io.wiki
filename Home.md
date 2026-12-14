@@ -17,6 +17,7 @@
     - [[Azure Storage Accounts]]
     - [[Infrastructure as Code]]
     - [[Azure Key Vault]]
+    - [[Azure Service Bus]]
     - [[Azure Container Registry]]
 ----
 
