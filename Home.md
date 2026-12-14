@@ -39,6 +39,7 @@
     - [[Azure App Registration]]
     - [[SAML Authentication]]
     - [[Software Vulnerability Scanning]]
+    - [[Cloudflare]]
 
 ----
 
