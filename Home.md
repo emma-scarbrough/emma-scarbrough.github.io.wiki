@@ -6,7 +6,10 @@
 ----
 
 - [[Application Security]]
-- - [[RBAC]]
+    - [[RBAC]]
+    - [[OAuth2]]
+    - [[Azure App Registration]]
+    - [[SAML Authentication]]
 
 ----
 
