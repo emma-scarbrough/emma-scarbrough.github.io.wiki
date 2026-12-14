@@ -6,10 +6,12 @@
 ----
 
 - [[Application Security]]
+    - [[TLS and SSL Certificates]]
     - [[RBAC]]
     - [[OAuth2]]
     - [[Azure App Registration]]
     - [[SAML Authentication]]
+    - [[Software Vulnerability Scanning]]
 
 ----
 
