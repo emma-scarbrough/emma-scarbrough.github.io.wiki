@@ -10,6 +10,13 @@
 ----
 
 - [[Microsoft Azure]]
+    - [[Azure App Registration]]
+    - [[Azure Function App]]
+    - [[Low Code Software]]
+    - [[Infrastructure as Code]]
+    - [[Azure Key Vault]]
+----
+
 - [[Systems Integration]]
 - [[Identity Governance]]
 
