@@ -1,3 +1,30 @@
+## Adding a User Account to a SQL Server
+The database needs to use SQL Server authentication if it's to be portable and allow other developers to connect their instances of the application to it.
+
+First, check whether SQL Server authentication is supported:
+```sql
+SELECT SERVERPROPERTY('IsIntegratedSecurityOnly')
+```
+
+If the value returned happens to be '1', run the following and restart the container service to enable SQL Server authentication:
+
+```sql
+EXEC xp_instance_regwrite N'HKEY_LOCAL_MACHINE', N'Software\Microsoft\MSSQLServer\MSSQLServer', N'LoginMode', REG_DWORD, 2
+```
+
+Then create the user account on the service:
+
+```sql
+CREATE LOGIN standarduser WITH PASSWORD=N'standardpass',
+DEFAULTDATABASE=[master], CHECK_EXPIRATION=OFF, CHECK_POLICY=OFF
+
+EXEC sp_addsrvrolemember 'standarduser', 'sysadmin'
+CREATE USER myusername FOR LOGIN standarduser WITH DEFAULT_SCHEMA=[dbo]
+```
+
+Replace 'standardpassword' with something more complex, or it won't work.
+
+----
 
 ## Recovering Files from a Legacy SQL Database
 It turned out that recovering files stored as IMAGE data in a legacy MS SQL database wasn't straitforward. I'd had a request to recover data from that.

@@ -32,3 +32,9 @@ Helps make Logic App services scalable.
 
 ## Azure Data Factory
 Database alternative.
+
+## Azure Container Registry
+
+## Azure Integration Services
+
+## Azure Service Bus
