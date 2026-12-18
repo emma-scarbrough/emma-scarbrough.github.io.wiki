@@ -13,9 +13,6 @@ Web Application configuration:
 - After registering, select 'Expose an API'.
 - The App ID URI should be the Web portal URI.
 
-
-
-
 ## SAML and Azure Active Directory
 1. Select Add provider for your portal.
 2. For Login provider, select Other. For Protocol, select SAML 2.0.
@@ -50,8 +47,6 @@ Paste the copied value of entityID as the Authentication type.
 Service provider realm: Enter the portal URL as the service provider realm. The portal URL might be different if you're using a custom domain name.
 
 Assertion consumer service URL: Enter the Reply URL for your portal in the Assertion consumer service URL text box.
-
-Assertion consumer service URL.
 
 **Note:** If you're using the default portal URL, you can copy and paste the Reply URL as shown in the Create and configure SAML 2.0 provider settings step. If you're using a custom domain name, enter the URL manually. Be sure that the value you enter here is exactly the same as the value you entered as the Redirect URI in the Azure portal earlier.
 

@@ -10,8 +10,8 @@ SSL and TLS certificates are contingent on the client(s) Web browsers storing th
 The other way it happens is an organisation might install self-signed certificates on the Web browsers it provisions to its employees. An organisation could also act as an intermediate authority to one of the public CAs.
 
 ----
-## Certificate Requests (CSRs)
-A CSR is a certificate request. Can be loaded as a .csr file.
+## Certificate Signing Requests (CSRs)
+The CSR is a certificate that must be signed by the owner of the domain in order to become a valid TLS/SSL certificate. This prevents others impersonating the organisation. Commonly I see this in the form of a vendor generating a CSR for the client organisation's domain. The client organisation, as the owner of the domain, must sign the CSR.
 
 ----
 ## Let's Encrypt Certificates
