@@ -38,3 +38,6 @@ Database alternative.
 ## Azure Integration Services
 
 ## Azure Service Bus
+
+## Azure Front Door
+See the [[Azure Front Door]] page.

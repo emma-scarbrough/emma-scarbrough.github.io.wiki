@@ -21,3 +21,8 @@ See [[OAuth2]]
 ## Secure configurations and secrets
 Several years ago, we started storing sensitive environment variables in configuration files, which should be inaccessible through the application itself. There is a danger the configuration files, containing secrets, would be inadvertently uploaded to a public repository, and that is one of the common ways security breaches occur.
 These days it's best practice to store sensitive variables in a Key Vault, or suchlike secrets storage, and reference them in the configuration files.
+
+## Web Application Firewall
+See:
+- [[Cloudflare]]
+- [[Azure Front Door]]
